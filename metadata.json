@@ -1,0 +1,6 @@
+{
+  "name": "TikTok LIVE 3D PRINTER – Interactive Live Game",
+  "description": "Interactive 3D printer live game for TikTok LIVE streams using Three.js, React, WebSockets, and real-time event printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
